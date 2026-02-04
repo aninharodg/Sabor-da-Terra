@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="pedido.css">
+    <title>Sabor da terra</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="topo">
+        <div class="logo">
+            <img src="imagens/logo.png" alt="logo">
+        </div>
+        <div class="pesquisar">
+            <input type="text" class="barradepesquisa" placeholder="Pesquisar...">
+        </div>
+    </div>
+
+    <div class="acoes-usuario">
+        <a href="telalogin.html">Login</a>
+        <span>|</span>
+        <a href="telacadastro.html">Cadastro</a>
+    </div>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="carrinho.html">Carrinho</a></li>
+                <li><a href="pedido.html" class="ativo">Pedido</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <h1 class="titulo-pagina">Meus Pedidos</h1>
+
+    <div class="container-pedidos">
+        <!-- Mensagem quando não há pedidos -->
+        <div class="sem-pedidos" id="semPedidos">
+            <i class="fas fa-box-open"></i>
+            <h2>Você ainda não tem pedidos</h2>
+            <p>Explore nossos produtos e faça seu primeiro pedido!</p>
+            <a href="produtos.html" class="btn-explorar">Explorar Produtos</a>
+        </div>
+
+        <!-- Lista de pedidos -->
+        <div class="lista-pedidos" id="listaPedidos">
+            <!-- Os pedidos serão inseridos aqui via JavaScript -->
+        </div>
+    </div>
+
+    <footer class="rodape">
+        © 2026 - Sabor da Terra - 
+        Desenvolvido por InfinityTech
+    </footer>
+
+    <script src="pedido.js"></script>
+</body>
+</html>

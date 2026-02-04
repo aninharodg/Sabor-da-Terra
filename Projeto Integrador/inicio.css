@@ -1,0 +1,180 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #f2e8c6;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ESTRUTURA DO TOPO - IGUAL À PÁGINA INICIAL */
+.topo {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 50px;
+}
+
+.logo {
+    flex: 0 0 auto;
+    margin-left: 20%; /* diminua esse valor para aproximar mais */
+}
+
+.logo img {
+    height: 80px;
+}
+
+.pesquisar {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    padding: 0 50px;
+    margin-right: 30%;
+}
+
+.barradepesquisa {
+    width: 100%;
+    max-width: 500px;
+    padding: 12px 20px;
+    border: 2px solid #8b6f47;
+    border-radius: 25px;
+    font-size: 16px;
+    background-color: white;
+    outline: none;
+}
+
+.barradepesquisa:focus {
+    border-color: #6b5637;
+}
+
+/* AÇÕES DE USUÁRIO (LOGIN/CADASTRO) */
+.acoes-usuario {
+    text-align: left;
+    padding: 10px 50px;
+    font-size: 14px;
+}
+
+.acoes-usuario a {
+    color: #473003;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.acoes-usuario a:hover {
+    text-decoration: underline;
+}
+
+.acoes-usuario span {
+    margin: 0 5px;
+    color: #473003;
+}
+
+/* NAVEGAÇÃO */
+header {
+    background-color: #473003;
+    text-align: center;
+    padding: 0%;
+    margin-bottom: 3%;
+    width: 60%;
+    align-self: center;
+    border-radius: 30px;
+}
+
+nav li {
+    display: inline-block;
+    margin-right: 5%;
+}
+
+nav a {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 3%;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+nav a.ativo {
+    background-color: #496a33;
+    border-radius: 20px;
+    padding: 8px 14px;
+}
+
+.titulo {
+    color: #ffffff;
+    background-color: #618245;
+    text-align: center;
+    width:50%;
+    align-self: center;
+    margin-bottom: 3%;
+    font-family: serif;
+    border-radius: 30px;
+}
+
+.historia_1 {
+    color: #ffffff;
+    background-color: #8b5e3b;
+    font-family:serif;
+    text-align: center;
+    border-radius: 30px;
+    align-self: center;
+    width: 90%;
+}
+
+.historia_2 {
+    color: #ffffff;
+    background-color: #473003;
+    font-family:serif;
+    text-align: center;
+    margin-bottom: 3%;
+    border-radius: 30px;
+    align-self: center;
+    width: 90%;
+}
+
+.historia_3 {
+    color: #ffffff;
+    background-color: #8b5e3b;
+    font-family:serif;
+    text-align: center;
+    margin-bottom: 3%;
+    border-radius: 30px;
+    align-self: center;
+    width: 90%;
+}
+
+.imagens_inicial {
+    text-align: center;
+}
+
+.paisagem_inicial {
+    border-radius: 30px;
+    margin-left: 15%;
+    margin-top: 3%;
+    width: 18%;
+    align-self: center;
+}
+
+.frasemotiva {
+    background-color: #bec168;
+    text-align: center;
+    border-radius: 30px;
+    width: 18%;
+    align-self: center;
+    font-family: serif;
+    margin-left: 35%;
+    margin-top: -11%;
+}
+
+.rodape {
+    background-color: #2f5d3a;
+    color: white;
+    text-align: center;
+    padding: 3%;
+    width: 100%;
+    margin-top: 15%;
+}

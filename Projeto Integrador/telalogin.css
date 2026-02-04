@@ -1,0 +1,151 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Times New Roman", serif;
+}
+
+/* FUNDO DA PÁGINA */
+body {
+    background-color: #f2e8c6;
+    color: #432419;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* TOPO / MENU */
+header.topo {
+    background-color: #432419;
+    padding: 20px;
+    text-align: center;
+}
+
+header.topo nav a {
+    color: #f2e8c6;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+header.topo nav a:hover {
+    text-decoration: underline;
+}
+
+/* CONTAINER CENTRAL */
+.centro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+
+/* TÍTULO */
+.centro h1 {
+    font-size: 42px;
+    margin-bottom: 30px;
+}
+
+/* FORMULÁRIO */
+.centro form {
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* GRUPOS */
+.centro form div {
+    display: flex;
+    flex-direction: column;
+}
+
+/* LABEL */
+.centro label {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+/* INPUTS */
+.input {
+    padding: 12px 18px;
+    border-radius: 25px;
+    border: 1px solid #c0bbbb;
+    outline: none;
+    font-size: 16px;
+}
+
+/* LINK */
+.centro a {
+    text-align: center;
+    margin-top: 10px;
+    color: #432419;
+    text-decoration: none;
+}
+
+.centro a:hover {
+    text-decoration: underline;
+}
+
+/* BOTÃO */
+.centro button {
+    margin-top: 20px;
+    width: 200px;
+    align-self: center;
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    background-color: #432419;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.centro button:hover {
+    opacity: 0.85;
+}
+
+/* TEXTO FINAL */
+.centro p {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* RODAPÉ */
+footer {
+    margin-top: 60px;
+    text-align: center;
+    font-size: 12px;
+    padding: 20px;
+}
+
+.rodape {
+    background-color: #2f5d3a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+
+main {
+    flex: 1;
+}
+
+.voltar-inicio {
+    align-self: flex-start;
+    margin-bottom: 30px;
+    margin-left: 20px;
+    color: #432419;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.voltar-inicio:hover {
+    color: #2f5d3a;
+    text-decoration: underline;
+}
